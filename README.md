@@ -15,20 +15,21 @@
 
 ## ✨ About Me
 
-- 👩‍💻 Computer Networks Technician currently pursuing a Bachelor's degree in IT  
-- 🔧 Interested in IT support, networks, and infrastructure  
-- 📚 Constantly learning and focused on professional growth  
-- 💼 Experience with customer service and technical support, developing communication and problem-solving skills  
-- 🚀 Seeking an internship opportunity in IT to apply and expand my knowledge  
+- 🎓 Computer Networks Technician graduated from ETEC Prof. Massuyuki Kawano.
+- 📚 Information Technology Bachelor's Degree student at UNIVESP.
+- 💻 Interested in computer networks, artificial intelligence, systems, and technology solutions.
+- 💼 Seeking my first professional opportunity in the IT field.
+- 🏅 Recognized as a top student and awarded an Honorable Mention.
+- 🌍 Selected for a cultural exchange program in Ireland.
 
 ---
 
 ## 🎯 Goals
 
-- 🚀 Land my first internship opportunity in IT  
-- 💻 Build a career in IT support and networking  
-- 🌐 Deepen my knowledge in networks  
-- 📚 Continuously grow in the technology field  
+- 🚀 Begin my professional journey through an IT internship.
+- 💡 Apply technical knowledge to real-world projects.
+- 🌐 Develop practical skills in networks, systems, and emerging technologies.
+- 📚 Continue learning and growing in the technology field.
 
 ---
 
@@ -39,8 +40,8 @@
 🌟 Recognized as a top student  
 🌍 Selected for a cultural exchange program in Ireland  
 
-🎓 **Bachelor's Degree in Information Technology**  
-Univesp – *(In progress)*  
+**🎓 Bachelor's Degree in Information Technology**
+UNIVESP — Currently studying  
 
 ---
 
@@ -66,18 +67,39 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
 
 ## 🚀 Featured Project
 
+###🥇 P0 – Intelligent IT Support Ticket Classifier
+
+📌 **An AI-powered application developed with Python and Flask to classify IT support requests using a Large Language Model (LLM).**
+
+**Technologies:**
+- Python and Flask
+- REST API
+- Docker and Gunicorn
+- Qwen LLM integration
+- Automated testing with pytest
+
+**Validation:**
+- ✅ 6 automated tests passed
+- ✅ 3 real tests using the Devel environment passed
+
+🔗 [GitHub Repository](https://github.com/CrisleiKeliJenuino/P0-classificador-Chamados)
+
+▶️ [Watch the project demonstration](https://youtu.be/lQ9HFGAtYi0)
+
+---
+
 ### 🧠 SmartCare – Elderly Monitoring System
 
-📌 **Practical IoT project focused on remote monitoring**
+📌 **An academic IoT project developed as part of my Computer Networks technical course, focused on intelligent remote monitoring using ESP32, sensors, Wi-Fi, and MQTT communication. Featured in the FETEPS Virtual Showcase.**
 
-🔗 **Check out my main project below:**  
-<br>
+**Technologies:**
+- ESP32
+- IoT sensors
+- MQTT protocol
+- Wi-Fi communication
+- Adafruit IO dashboard
 
-[![SmartCare on GitHub](https://img.shields.io/badge/Access%20Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/CrisleiKeliJenuino/SmartCare)
-
-📡 System developed with ESP32 using MQTT protocol  
-📊 Real-time data monitoring and transmission  
-📍 Focused on remote monitoring applications  
+🔗 [GitHub Repository](https://github.com/CrisleiKeliJenuino/SmartCare) 
 
 ---
 
