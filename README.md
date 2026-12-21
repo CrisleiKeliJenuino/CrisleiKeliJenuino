@@ -39,7 +39,6 @@
 🏅 Honorable Mention  
 🌟 Recognized as a top student  
 🌍 Selected for a cultural exchange program in Ireland  
-
 **🎓 Bachelor's Degree in Information Technology**
 UNIVESP — Currently studying  
 
@@ -67,9 +66,9 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
 
 ## 🚀 Featured Project
 
-###🥇 P0 – Intelligent IT Support Ticket Classifier
+🥇 P0 – Intelligent IT Support Ticket Classifier
 
-📌 **An AI-powered application developed with Python and Flask to classify IT support requests using a Large Language Model (LLM).**
+📌**An AI-powered application developed with Python and Flask to classify IT support requests using a Large Language Model (LLM).**
 
 **Technologies:**
 - Python and Flask
@@ -90,7 +89,7 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
 
 ### 🧠 SmartCare – Elderly Monitoring System
 
-📌 **An academic IoT project developed as part of my Computer Networks technical course, focused on intelligent remote monitoring using ESP32, sensors, Wi-Fi, and MQTT communication. Featured in the FETEPS Virtual Showcase.**
+📌**An academic IoT project developed as part of my Computer Networks technical course, focused on intelligent remote monitoring using ESP32, sensors, Wi-Fi, and MQTT communication. Featured in the FETEPS Virtual Showcase.**
 
 **Technologies:**
 - ESP32
