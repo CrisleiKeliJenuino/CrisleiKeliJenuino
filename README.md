@@ -107,7 +107,7 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
   <a href="https://github.com/CrisleiKeliJenuino/SmartCare">
     <img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github" alt="View on GitHub">
   </a>
-  <a href="LINK_DO_VIDEO">
+  <a href="https://www.youtube.com/watch?v=6QugrVdtrRk">
     <img src="https://img.shields.io/badge/YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube" alt="Watch Demo">
   </a>
 </p>
