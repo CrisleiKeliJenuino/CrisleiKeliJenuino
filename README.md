@@ -92,6 +92,18 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
 
 ---
 
+### 📚 PI 2 — UNIVESP
+
+Contributed to the project documentation and video production as part of the academic team.
+
+<p>
+  <a href="https://www.youtube.com/watch?v=rogMrlu2EEU">
+    <img src="https://img.shields.io/badge/YouTube-Watch_Project-FF0000?style=for-the-badge&logo=youtube" alt="Watch Project">
+  </a>
+</p>
+
+---
+
 ### 🧠 SmartCare – Elderly Monitoring System
 
 📌**An academic IoT project developed as part of my Computer Networks technical course, focused on intelligent remote monitoring using ESP32, sensors, Wi-Fi, and MQTT communication. Featured in the FETEPS Virtual Showcase.**
