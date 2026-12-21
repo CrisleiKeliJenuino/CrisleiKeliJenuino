@@ -44,8 +44,12 @@
 🏅 Menção Honrosa  
 🌟 Reconhecida como aluna destaque  
 🌍 Selecionada para programa de intercâmbio cultural na Irlanda  
-🎓 **Bacharelado em Tecnologia da Informação**  
-Univesp – *(Em andamento)*  
+
+🎓 **Bacharelado em Tecnologia da Informação — UNIVESP**
+- Em andamento
+- 📊 87,69% da matriz curricular integralizada (2.280h de 2.600h)
+- 📚 Etapa final: falta concluir 1 Projeto Integrador.
+- 📅 Previsão de conclusão: 2027.
 
 ---
 
