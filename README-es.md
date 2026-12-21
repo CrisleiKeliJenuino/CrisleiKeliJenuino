@@ -8,27 +8,28 @@
 <h1 align="center">✨ ¡Hola, soy Crislei! ✨</h1>
 
 <p align="center">
-💻 Estudiante de TI | 🌐 Redes de Computadoras | 🛠️ Soporte Técnico  
+💻 Tecnología de la Información | 🌐 Redes de Computadoras | 🤖 Inteligencia Artificial  
 </p>
 
 ---
 
 ## ✨ Sobre mí
 
-- 👩‍💻 Técnica en Redes de Computadoras en formación superior en TI  
-- 🔧 Interés en soporte técnico, redes e infraestructura  
-- 📚 En constante aprendizaje y enfocada en el desarrollo profesional  
-- 💼 Experiencia en atención al cliente y soporte técnico, desarrollando habilidades de comunicación y resolución de problemas  
-- 🚀 Buscando una oportunidad de prácticas (pasantía) en TI para aplicar y ampliar mis conocimientos  
+- 🎓 Técnica en Redes de Computadoras, graduada por ETEC Prof. Massuyuki Kawano.
+- 📚 Estudiante de la Licenciatura en Tecnología de la Información en UNIVESP.
+- 💻 Interesada en redes de computadoras, inteligencia artificial, sistemas y soluciones tecnológicas.
+- 💼 Buscando mi primera oportunidad profesional en el área de TI.
+- 🏅 Reconocida como estudiante destacada y distinguida con una Mención Honorífica.
+- 🌍 Seleccionada para un programa de intercambio cultural en Irlanda.
 
 ---
 
 ## 🎯 Objetivos
 
-- 🚀 Conseguir mi primera oportunidad de prácticas en TI  
-- 💻 Desarrollar una carrera en soporte técnico y redes  
-- 🌐 Profundizar conocimientos en redes  
-- 📚 Seguir creciendo en el área tecnológica  
+- 🚀 Conseguir mi primera oportunidad de prácticas profesionales en TI.
+- 💡 Aplicar mis conocimientos técnicos en proyectos reales.
+- 🌐 Desarrollar habilidades prácticas en redes, sistemas y tecnologías emergentes.
+- 📚 Seguir aprendiendo y creciendo en el área tecnológica.
 
 ---
 
@@ -38,7 +39,6 @@
 🏅 Mención Honorífica  
 🌟 Reconocida como estudiante destacada  
 🌍 Seleccionada para un programa de intercambio cultural en Irlanda  
-
 🎓 **Licenciatura en Tecnología de la Información**  
 Univesp – *(En curso)*  
 
@@ -50,7 +50,7 @@ Univesp – *(En curso)*
 
 ## 🛠️ Habilidades Técnicas
 
-### 🌐 Redes e Infraestructura
+### 🌐 Redes y Tecnología
 🐧Linux | TCP/IP | Modelo OSI | Wireshark | Configuración de Redes | VirtualBox  
 
 ### 🧰 Soporte Técnico
@@ -59,25 +59,71 @@ Atención a usuarios | Resolución de problemas | Instalación y configuración 
 ### 🧰 Herramientas
 Git | GitHub | VS Code  
 
-### 💻 Conocimientos en Desarrollo
+### 💻 Conocimientos Tecnológicos
 HTML | CSS | JavaScript (básico) | Node.js (básico) | SQL (básico)  
 
 ---
 
-## 🚀 Proyecto Destacado
+
+## 🚀 Proyectos Destacados
+
+### 🥇 P0 – Clasificador Inteligente de Solicitudes de Soporte de TI
+
+📌 **Aplicación desarrollada con Python y Flask para clasificar solicitudes de soporte técnico mediante un Modelo de Lenguaje Grande (LLM).**
+
+**Tecnologías:**
+- Python y Flask
+- API REST
+- Docker y Gunicorn
+- Integración con el LLM Qwen
+- Pruebas automatizadas con pytest
+
+**Validación:**
+- ✅ 6 pruebas automatizadas aprobadas
+- ✅ 3 pruebas reales realizadas en el entorno Devel
+
+<p>
+  <a href="https://github.com/CrisleiKeliJenuino/P0-classificador-Chamados">
+    <img src="https://img.shields.io/badge/GitHub-Ver_Proyecto-181717?style=for-the-badge&logo=github" alt="Ver en GitHub">
+  </a>
+  <a href="https://youtu.be/lQ9HFGAtYi0">
+    <img src="https://img.shields.io/badge/YouTube-Ver_Demostración-FF0000?style=for-the-badge&logo=youtube" alt="Ver Demostración">
+  </a>
+</p>
+
+---
+
+### 📚 PI 2 — UNIVESP
+
+Contribuí a la documentación del proyecto y a la producción del video como parte del equipo académico.
+
+<p>
+  <a href="https://www.youtube.com/watch?v=rogMrlu2EEU">
+    <img src="https://img.shields.io/badge/YouTube-Ver_Proyecto-FF0000?style=for-the-badge&logo=youtube" alt="Ver Proyecto">
+  </a>
+</p>
+
+---
 
 ### 🧠 SmartCare – Sistema de Monitoreo para Personas Mayores
 
-📌 **Proyecto práctico de IoT enfocado en monitoreo remoto**
+📌 **Proyecto académico de IoT realizado en equipo durante el curso Técnico en Redes de Computadoras, enfocado en el monitoreo remoto inteligente mediante ESP32, sensores, Wi-Fi y comunicación MQTT. Presentado en la Vitrina Virtual de FETEPS.**
 
-🔗 **Consulta mi proyecto principal a continuación:**  
-<br>
+**Tecnologías:**
+- ESP32
+- Sensores IoT
+- Protocolo MQTT
+- Comunicación Wi-Fi
+- Panel de control Adafruit IO
 
-[![SmartCare en GitHub](https://img.shields.io/badge/Ver%20Proyecto-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/CrisleiKeliJenuino/SmartCare)
-
-📡 Sistema desarrollado con ESP32 utilizando protocolo MQTT  
-📊 Monitoreo y transmisión de datos en tiempo real  
-📍 Enfocado en aplicaciones de monitoreo remoto  
+<p>
+  <a href="https://github.com/CrisleiKeliJenuino/SmartCare">
+    <img src="https://img.shields.io/badge/GitHub-Ver_Proyecto-181717?style=for-the-badge&logo=github" alt="Ver en GitHub">
+  </a>
+  <a href="https://www.youtube.com/watch?v=6QugrVdtrRk">
+    <img src="https://img.shields.io/badge/YouTube-Ver_Video-FF0000?style=for-the-badge&logo=youtube" alt="Ver Video">
+  </a>
+</p>
 
 ---
 
