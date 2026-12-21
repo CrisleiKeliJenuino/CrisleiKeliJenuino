@@ -39,8 +39,12 @@
 🏅 Honorable Mention  
 🌟 Recognized as a top student  
 🌍 Selected for a cultural exchange program in Ireland  
-**🎓 Bachelor's Degree in Information Technology**
-UNIVESP — Currently studying  
+
+🎓 **Bachelor's Degree in Information Technology — UNIVESP**
+- In progress
+- 📊 87.69% of the curriculum completed (2,280h out of 2,600h)
+- 📚 Final stage: only 1 Integrative Project remaining.
+- 📅 Expected completion: 2027.
 
 ---
 
