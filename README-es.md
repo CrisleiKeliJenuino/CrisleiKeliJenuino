@@ -39,8 +39,12 @@
 🏅 Mención Honorífica  
 🌟 Reconocida como estudiante destacada  
 🌍 Seleccionada para un programa de intercambio cultural en Irlanda  
-🎓 **Licenciatura en Tecnología de la Información**  
-Univesp – *(En curso)*  
+
+🎓 **Carrera de Tecnología de la Información — UNIVESP**
+- En curso
+- 📊 87,69% del plan de estudios completado (2.280h de 2.600h)
+- 📚 Etapa final: solo falta completar 1 Proyecto Integrador.
+- 📅 Finalización prevista: 2027.
 
 ---
 
