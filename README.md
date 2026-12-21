@@ -59,8 +59,8 @@ User support | Troubleshooting | System installation and configuration | Remote 
 ### 🧰 Tools
 Git | GitHub | VS Code  
 
-### 💻 Development Knowledge
-HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)  
+### 💻 Development & Knowledge
+HTML | CSS | JavaScript | Node.js | SQL | Python 
 
 ---
 
