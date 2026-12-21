@@ -59,11 +59,10 @@ Atención a usuarios | Resolución de problemas | Instalación y configuración 
 ### 🧰 Herramientas
 Git | GitHub | VS Code  
 
-### 💻 Conocimientos Tecnológicos
-HTML | CSS | JavaScript (básico) | Node.js (básico) | SQL (básico)  
+### 🧠 Conocimientos y Tecnologías
+HTML | CSS | JavaScript | Node.js | SQL | Python
 
 ---
-
 
 ## 🚀 Proyectos Destacados
 
