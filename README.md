@@ -81,9 +81,14 @@ HTML | CSS | JavaScript (basic) | Node.js (basic) | SQL (basic)
 - ✅ 6 automated tests passed
 - ✅ 3 real tests using the Devel environment passed
 
-🔗 [GitHub Repository](https://github.com/CrisleiKeliJenuino/P0-classificador-Chamados)
-
-▶️ [Watch the project demonstration](https://youtu.be/lQ9HFGAtYi0)
+<p>
+  <a href="https://github.com/CrisleiKeliJenuino/P0-classificador-Chamados">
+    <img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github" alt="View on GitHub">
+  </a>
+  <a href="https://youtu.be/lQ9HFGAtYi0">
+    <img src="https://img.shields.io/badge/YouTube-Watch_Demo-FF0000?style=for-the-badge&logo=youtube" alt="Watch Demo">
+  </a>
+</p>
 
 ---
 
