@@ -50,8 +50,8 @@ UNIVESP — Currently studying
 
 ## 🛠️ Technical Skills
 
-### 🌐 Networks & Infrastructure
-🐧Linux | TCP/IP | OSI Model | Wireshark | Network Configuration | VirtualBox  
+ ### 🌐 Networks & Technology
+🐧Linux | TCP/IP | OSI Model | Wireshark | Network Configuration | VirtualBox
 
 ### 🧰 IT Support
 User support | Troubleshooting | System installation and configuration | Remote support  
