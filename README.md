@@ -8,7 +8,7 @@
 <h1 align="center">✨ Hi, I'm Crislei! ✨</h1>
 
 <p align="center">
-💻 IT Student | 🌐 Computer Networks | 🛠️ IT Support  
+💻 Information Technology | 🌐 Computer Networks | 🤖 Artificial Intelligence
 </p>
 
 ---
